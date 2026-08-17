@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPrime Vision Optical Clinic | See Better. Live Better.</title>
+  <meta name="description" content="iPrime Vision Optical Clinic offers eye examinations, prescription management, eyewear, and optical consultation. Book your appointment online.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for keyboard/screen-reader users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== HEADER / NAVIGATION ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-eye logo-icon" aria-hidden="true"></i>
+        <span>iPrime <strong>Vision</strong></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul class="nav-list" id="navList">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#eyewear" class="nav-link">Eyewear</a></li>
+          <li><a href="#appointment" class="nav-link">Appointment</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li id="navAuth"><a href="#" class="nav-link" id="navLoginBtn">Login</a></li>
+        </ul>
+      </nav>
+
+      <a href="#appointment" class="btn btn-primary btn-header-cta">Book an Appointment</a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navList">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">iPrime Vision Optical Clinic</p>
+          <h1>See Better. <span>Live Better.</span></h1>
+          <p class="hero-text">Quality eye care and stylish eyewear designed to help you see the world more clearly.</p>
+          <div class="hero-actions">
+            <a href="#appointment" class="btn btn-primary">Book an Appointment</a>
+            <a href="#services" class="btn btn-secondary">Explore Our Services</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero-illustration.svg" alt="Illustration of eyeglasses resting in front of a stylized eye, representing clear vision" width="560" height="480">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow center">About Us</p>
+        <h2 class="section-title center">About iPrime Vision</h2>
+
+        <div class="about-grid">
+          <div class="about-media">
+            <img src="images/about-clinic.svg" alt="Illustration of a calm, modern optical clinic interior with an eye chart and examination area" width="520" height="420">
+          </div>
+          <div class="about-content">
+            <p>iPrime Vision Optical Clinic provides accessible and professional optical services focused on our patients' eye-care needs. From routine eye examinations to guidance on choosing the right eyewear, our team is here to support your vision health at every step.</p>
+            <p><strong>Our mission</strong> is to make quality eye care simple, welcoming, and easy to understand — for every patient, regardless of age or experience with optical services.</p>
+
+            <ul class="about-points">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Patient-focused care in every visit</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Clear, honest guidance on your eye health</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> A comfortable, easy-to-navigate clinic experience</li>
+            </ul>
+
+            <div class="stat-cards">
+              <div class="stat-card">
+                <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+                <p>Patient-Focused Care</p>
+              </div>
+              <div class="stat-card">
+                <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
+                <p>Professional Optical Services</p>
+              </div>
+              <div class="stat-card">
+                <i class="fa-solid fa-glasses" aria-hidden="true"></i>
+                <p>Quality Eyewear</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <p class="eyebrow center">What We Offer</p>
+        <h2 class="section-title center">Our Optical Services</h2>
+        <p class="section-subtitle center">Everything you need for clearer, healthier vision — explained simply and delivered with care.</p>
+
+        <div class="card-grid services-grid">
+
+          <article class="card service-card">
+            <div class="card-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></div>
+            <h3>Eye Examination</h3>
+            <p>Basic eye examination and vision assessment to understand your current eye health.</p>
+            <button type="button" class="btn-link service-learn-more">Learn More</button>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon"><i class="fa-solid fa-file-medical" aria-hidden="true"></i></div>
+            <h3>Prescription Management</h3>
+            <p>Help patients manage and understand their eyeglass prescriptions.</p>
+            <button type="button" class="btn-link service-learn-more">Learn More</button>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon"><i class="fa-solid fa-glasses" aria-hidden="true"></i></div>
+            <h3>Eyeglasses</h3>
+            <p>Browse available eyeglass styles suitable for different preferences and needs.</p>
+            <button type="button" class="btn-link service-learn-more">Learn More</button>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon"><i class="fa-solid fa-circle-dot" aria-hidden="true"></i></div>
+            <h3>Contact Lens Assistance</h3>
+            <p>Provide information and assistance related to contact lenses.</p>
+            <button type="button" class="btn-link service-learn-more">Learn More</button>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon"><i class="fa-solid fa-vector-square" aria-hidden="true"></i></div>
+            <h3>Frame Selection</h3>
+            <p>Help customers choose frames based on comfort, style, and preference.</p>
+            <button type="button" class="btn-link service-learn-more">Learn More</button>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+            <h3>Optical Consultation</h3>
+            <p>Provide patient-centered assistance regarding your optical needs.</p>
+            <button type="button" class="btn-link service-learn-more">Learn More</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EYEWEAR ===================== -->
+    <section class="section" id="eyewear">
+      <div class="container">
+        <p class="eyebrow center">Browse Our Collection</p>
+        <h2 class="section-title center">Eyewear Collection</h2>
+        <p class="section-subtitle center">A closer look at the styles available at iPrime Vision. Tap a card to learn more about each category.</p>
+
+        <div class="card-grid eyewear-grid">
+
+          <article class="card eyewear-card">
+            <div class="eyewear-image">
+              <img src="images/frame-classic.svg" alt="Illustration of classic round eyeglass frames" width="300" height="200" loading="lazy">
+            </div>
+            <div class="eyewear-body">
+              <h3>Classic Frames</h3>
+              <p>Timeless round and oval shapes that suit a wide range of face shapes and preferences.</p>
+              <button type="button" class="btn btn-outline eyewear-details-btn" data-eyewear="classic">View Details</button>
+            </div>
+          </article>
+
+          <article class="card eyewear-card">
+            <div class="eyewear-image">
+              <img src="images/frame-modern.svg" alt="Illustration of modern angular eyeglass frames" width="300" height="200" loading="lazy">
+            </div>
+            <div class="eyewear-body">
+              <h3>Modern Frames</h3>
+              <p>Bold, angular designs for patients who want their eyewear to make a statement.</p>
+              <button type="button" class="btn btn-outline eyewear-details-btn" data-eyewear="modern">View Details</button>
+            </div>
+          </article>
+
+          <article class="card eyewear-card">
+            <div class="eyewear-image">
+              <img src="images/frame-lightweight.svg" alt="Illustration of lightweight rimless eyeglass frames" width="300" height="200" loading="lazy">
+            </div>
+            <div class="eyewear-body">
+              <h3>Lightweight Frames</h3>
+              <p>Minimal, rimless styles built for all-day comfort and a barely-there feel.</p>
+              <button type="button" class="btn btn-outline eyewear-details-btn" data-eyewear="lightweight">View Details</button>
+            </div>
+          </article>
+
+          <article class="card eyewear-card">
+            <div class="eyewear-image">
+              <img src="images/frame-everyday.svg" alt="Illustration of everyday rectangular eyeglass frames" width="300" height="200" loading="lazy">
+            </div>
+            <div class="eyewear-body">
+              <h3>Everyday Eyewear</h3>
+              <p>Practical, versatile frames designed for daily wear at school, work, or home.</p>
+              <button type="button" class="btn btn-outline eyewear-details-btn" data-eyewear="everyday">View Details</button>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="note-text"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Styles shown are representative categories. Please visit or contact the clinic for current availability.</p>
+      </div>
+    </section>
+
+    <!-- ===================== APPOINTMENT ===================== -->
+    <section class="section section-alt" id="appointment">
+      <div class="container">
+        <p class="eyebrow center">Let's Get Started</p>
+        <h2 class="section-title center">Book an Appointment</h2>
+        <p class="section-subtitle center">Fill out the form below and our clinic team will reach out to confirm your visit.</p>
+
+        <div class="appointment-wrapper">
+          <form id="appointmentForm" class="appointment-form" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="required">*</span></label>
+                <input type="text" id="fullName" name="fullName" required autocomplete="name" placeholder="Juan Dela Cruz">
+                <span class="field-error" id="error-fullName"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="juan@example.com">
+                <span class="field-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="09XX XXX XXXX">
+                <span class="field-error" id="error-phone"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service <span class="required">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="Eye Examination">Eye Examination</option>
+                  <option value="Prescription Management">Prescription Management</option>
+                  <option value="Eyeglasses">Eyeglasses</option>
+                  <option value="Contact Lens Assistance">Contact Lens Assistance</option>
+                  <option value="Frame Selection">Frame Selection</option>
+                  <option value="Optical Consultation">Optical Consultation</option>
+                </select>
+                <span class="field-error" id="error-service"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prefDate">Preferred Date <span class="required">*</span></label>
+                <input type="date" id="prefDate" name="prefDate" required>
+                <span class="field-error" id="error-prefDate"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="prefTime">Preferred Time <span class="required">*</span></label>
+                <input type="time" id="prefTime" name="prefTime" required>
+                <span class="field-error" id="error-prefTime"></span>
+              </div>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="message">Message / Additional Concern</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your concern (optional)"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">Request Appointment</button>
+
+            <!-- Status region for form feedback (visibility of system status) -->
+            <div id="formStatus" class="form-status" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="eyebrow center">Get In Touch</p>
+        <h2 class="section-title center">Contact Us</h2>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <h3>Address</h3>
+            <p>[Clinic Address]</p>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <h3>Phone</h3>
+            <p>[Phone Number]</p>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <h3>Email</h3>
+            <p>[Email Address]</p>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            <h3>Opening Hours</h3>
+            <p>[Clinic Hours]</p>
+          </div>
+        </div>
+
+        <div class="social-links" aria-label="Social media">
+          <a href="#" class="social-icon" aria-label="Facebook (placeholder link)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram (placeholder link)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" class="social-icon" aria-label="Messenger (placeholder link)"><i class="fa-brands fa-facebook-messenger" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <i class="fa-solid fa-eye logo-icon" aria-hidden="true"></i>
+          <span>iPrime <strong>Vision</strong></span>
+        </a>
+        <p>Clear vision. Better care.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="footer-copy">© 2026 iPrime Vision Optical Clinic</p>
+  </footer>
+
+  <!-- ===================== EYEWEAR MODAL ===================== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" id="eyewearModal">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close details panel">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <img id="modalImage" src="" alt="" width="300" height="200">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <!-- LOGIN MODAL (front-end demo only) -->
+  <div class="modal-overlay" id="loginOverlay">
+    <div class="modal login-modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button type="button" class="modal-close" id="loginClose" aria-label="Close login">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="auth-card">
+        <div class="auth-brand">
+          <i class="fa-solid fa-eye logo-icon" aria-hidden="true"></i>
+          <span class="logo-text">iPrime</span>
+        </div>
+
+        <!-- Sign In Panel -->
+        <section class="auth-panel auth-signin" id="panelSignIn">
+          <p class="login-label">SIGN IN</p>
+          <h2 class="login-heading">Welcome back</h2>
+          <p class="login-sub">Sign in to your iPrime Vision account.</p>
+          <form id="loginForm" class="login-form" novalidate>
+            <label for="loginUser">Email Address</label>
+            <input id="loginUser" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+            <div class="field-error" id="loginUserError"></div>
+
+            <label for="loginPass">Password</label>
+            <div class="password-row">
+              <input id="loginPass" name="password" type="password" placeholder="Enter your password" autocomplete="current-password">
+              <button type="button" class="btn-link pwd-toggle" data-target="loginPass" aria-label="Toggle password visibility">Show</button>
+            </div>
+            <div class="field-error" id="loginPassError"></div>
+
+            <div class="login-actions">
+              <button type="submit" class="btn btn-primary login-submit">Sign In →</button>
+            </div>
+
+            <p class="help-row"><a href="#" id="switchToReset" class="link-blue">Forgot Password?</a></p>
+            <p class="help-row">New to iPrime? <a href="#" id="switchToRegister" class="link-blue">Create an account</a></p>
+
+            <div id="loginStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </section>
+
+        <!-- Register Panel -->
+        <section class="auth-panel auth-register" id="panelRegister" hidden>
+          <p class="login-label">CREATE ACCOUNT</p>
+          <h2 class="login-heading">Create your account</h2>
+          <p class="login-sub">Join iPrime Vision to manage your appointments and optical information.</p>
+          <form id="registerForm" class="register-form" novalidate>
+            <label for="regFullName">Full Name</label>
+            <input id="regFullName" name="full_name" type="text" placeholder="Enter your full name" autocomplete="name">
+            <div class="field-error" id="regFullNameError"></div>
+
+            <label for="regEmail">Email Address</label>
+            <input id="regEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+            <div class="field-error" id="regEmailError"></div>
+
+            <label for="regPhone">Phone Number</label>
+            <input id="regPhone" name="phone" type="tel" placeholder="09XXXXXXXXX" autocomplete="tel">
+            <div class="field-error" id="regPhoneError"></div>
+
+            <label for="regDob">Date of Birth</label>
+            <input id="regDob" name="dob" type="date">
+            <div class="field-error" id="regDobError"></div>
+
+            <label for="regAddress">Address</label>
+            <input id="regAddress" name="address" type="text" placeholder="Enter your address" autocomplete="street-address">
+            <div class="field-error" id="regAddressError"></div>
+
+            <label for="regPass">Password</label>
+            <div class="password-row">
+              <input id="regPass" name="password" type="password" placeholder="Create a password" autocomplete="new-password">
+              <button type="button" class="btn-link pwd-toggle" data-target="regPass" aria-label="Toggle password visibility">Show</button>
+            </div>
+            <div class="password-hint">Password must contain at least 8 characters.</div>
+            <div class="password-strength" id="regPassStrength">Strength: <span>—</span></div>
+            <div class="field-error" id="regPassError"></div>
+
+            <label for="regPassConfirm">Confirm Password</label>
+            <div class="password-row">
+              <input id="regPassConfirm" name="confirm_password" type="password" placeholder="Confirm your password" autocomplete="new-password">
+              <button type="button" class="btn-link pwd-toggle" data-target="regPassConfirm" aria-label="Toggle password visibility">Show</button>
+            </div>
+            <div class="field-error" id="regPassConfirmError"></div>
+
+            <div class="form-row terms">
+              <input type="checkbox" id="regTerms" name="terms">
+              <label for="regTerms">I agree to the <a href="#" class="link-blue">Terms of Service</a> and <a href="#" class="link-blue">Privacy Policy</a>.</label>
+            </div>
+            <div class="field-error" id="regTermsError"></div>
+
+            <div class="login-actions">
+              <button type="submit" class="btn btn-primary create-submit">Create Account →</button>
+            </div>
+
+            <p class="help-row">Already have an account? <a href="#" id="switchToSignIn" class="link-blue">Sign in</a></p>
+            <div id="regStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </section>
+
+        <!-- Reset Panel -->
+        <section class="auth-panel auth-reset" id="panelReset" hidden>
+          <p class="login-label">RESET PASSWORD</p>
+          <h2 class="login-heading">Reset your password</h2>
+          <p class="login-sub">Enter your email address and we'll help you reset your password.</p>
+          <form id="resetForm" class="reset-form" novalidate>
+            <label for="resetEmail">Email Address</label>
+            <input id="resetEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+            <div class="field-error" id="resetEmailError"></div>
+
+            <div class="login-actions">
+              <button type="submit" class="btn btn-primary reset-submit">Send Reset Link</button>
+            </div>
+
+            <p class="help-row">Remembered your password? <a href="#" id="resetToSignIn" class="link-blue">Sign in</a></p>
+            <div id="resetStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
